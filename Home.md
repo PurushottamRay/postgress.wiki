@@ -1,0 +1,3 @@
+--How to get UTC time in postgres
+
+SELECT CAST(LOCALTIMESTAMP AT TIME ZONE 'UTC' AS TIMESTAMP);
